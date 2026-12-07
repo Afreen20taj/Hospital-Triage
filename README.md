@@ -66,3 +66,28 @@ Algorithms and Operations
 - **Data Structure:** Priority Queue
 - **Heap Type:** Min Heap
 - **Concepts:** Structures, Arrays, Functions and Heap Operations
+## AI Tool Usage and Modifications
+
+**AI Tool Used:** ChatGPT (OpenAI)
+
+ChatGPT was used as an AI-assisted coding tool during the development of the Hospital Emergency Triage Management System.
+
+Initially, we provided a prompt to generate a C program implementing a Priority Queue using a Binary Min-Heap, where patients with smaller priority numbers would be treated first.
+
+The initial code provided by AI contained predefined patient details. We identified that this was not suitable for our requirements because the system needed to accept patient information dynamically.
+
+Therefore, we provided additional prompts to modify the program and incorporate the following features:
+
+1. Dynamic input of patient name, age and priority.
+2. Automatic generation of unique patient IDs.
+3. Menu-driven operations for adding, treating, viewing, displaying and searching patients.
+4. Min-Heap implementation using heapify-up and heapify-down operations.
+5. FIFO handling when multiple patients have equal priorities.
+6. Input validation and error handling.
+7. Handling of empty waiting lists and invalid patient searches.
+
+We reviewed the generated code and incorporated these changes into the final implementation. We also tested the program using different patient priorities and input conditions.
+
+
+
+AI was used as an assisting tool, while the project requirements, modifications and testing were carried out by our team.
