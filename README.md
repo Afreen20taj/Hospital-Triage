@@ -72,9 +72,9 @@ Algorithms and Operations
 
 ChatGPT was used as an AI-assisted coding tool during the development of the Hospital Emergency Triage Management System.
 
-Initially, we provided a prompt to generate a C program implementing a Priority Queue using a Binary Min-Heap, where patients with smaller priority numbers would be treated first.
+PROMPT GIVEN:Initially, we provided a prompt to generate a C program implementing a Priority Queue using a Binary Min-Heap, where patients with smaller priority numbers would be treated first.
 
-The initial code provided by AI contained predefined patient details. We identified that this was not suitable for our requirements because the system needed to accept patient information dynamically.
+OUTPUT RECEIVED:The initial code provided by AI contained predefined patient details. We identified that this was not suitable for our requirements because the system needed to accept patient information dynamically.
 
 Therefore, we provided additional prompts to modify the program and incorporate the following features:
 
